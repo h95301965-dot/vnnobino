@@ -1,0 +1,6 @@
+{
+  "name": "VNNOBINO - Báo điện tử tiếng Việt",
+  "description": "Trang thông tin tin tức báo điện tử VNNOBINO theo phong cách VnExpress, tích hợp đăng nhập Google/Email, lưu yêu thích, bình luận, cơ sở dữ liệu và quản trị viên đăng bài.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
